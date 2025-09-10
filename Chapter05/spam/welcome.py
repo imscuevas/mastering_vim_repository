@@ -1,9 +1,9 @@
 #!/usr/bin/python
 
-from kitchen import bacon, egg, sausage, lobster_thermidor
+from kitchen import bacon, egg, sausage, lobster_thermidor, tomato
 import random
 
-INGREDIENTS = [egg.Egg(), bacon.Bacon(), lobster_thermidor.LobsterThermidor(), sausage.Sausage()]
+INGREDIENTS = [egg.Egg(), bacon.Bacon(), lobster_thermidor.LobsterThermidor(), tomato.Tomato(), sausage.Sausage()]
 
 def prepare_ingredient(ingredient):
     has_spam = random.choice([True,  False])
