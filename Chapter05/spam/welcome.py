@@ -6,8 +6,7 @@ import random
 INGREDIENTS = [egg.Egg(), bacon.Bacon(), lobster_thermidor.LobsterThermidor(), tomato.Tomato(), sausage.Sausage()]
 
 def prepare_ingredient(ingredient):
-    has_spam = random.choice([True,  False])
-    return ingredient.prepare(has_spam)
+    return ingredient.prepare(with_spam=False)
 
 def main():
     print('Scene: A cafe. A man and his wife enter.')
